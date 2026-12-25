@@ -1,6 +1,6 @@
 # 阿松
 
-**易学与子平命理研习** · [官方阅读站](https://kuyakimtrading-a11y.github.io/)
+**易学与子平命理研习** · [官方阅读站](https://huofengdingsong50.github.io/)
 
 > **补古人之未言，校旧书之未明，立新时代之子平正法。**
 >
@@ -20,17 +20,17 @@
 
 《周易》原文、卦图与人生读法。从乾到未济读完六十四卦，再读通行本《易传》十翼。书中以高清卦图标明爻位，将古文、白话、校读、今解与原创虚构故事分开，把经传中的位置、时机和边界带回现实判断。
 
-- **在线阅读**：[网页原版阅读与全书搜索](https://kuyakimtrading-a11y.github.io/iching-interpretation/read.html)
-- **电子书下载**：[下载 PDF 定稿（510 页）](https://github.com/kuyakimtrading-a11y/iching-interpretation/releases/download/v1.1.0/iching-interpretation.pdf) · [下载 EPUB 重排版](https://github.com/kuyakimtrading-a11y/iching-interpretation/releases/download/v1.1.0/iching-interpretation.epub)
-- **项目主页**：[GitHub 仓库](https://github.com/kuyakimtrading-a11y/iching-interpretation) · [v1.1.0 Release](https://github.com/kuyakimtrading-a11y/iching-interpretation/releases/tag/v1.1.0) · [作品详情页](https://kuyakimtrading-a11y.github.io/iching-interpretation/index.html)
+- **在线阅读**：[网页原版阅读与全书搜索](https://huofengdingsong50.github.io/iching-interpretation/read.html)
+- **电子书下载**：[下载 PDF 定稿（510 页）](https://github.com/huofengdingsong50/iching-interpretation/releases/download/v1.1.0/iching-interpretation.pdf) · [下载 EPUB 重排版](https://github.com/huofengdingsong50/iching-interpretation/releases/download/v1.1.0/iching-interpretation.epub)
+- **项目主页**：[GitHub 仓库](https://github.com/huofengdingsong50/iching-interpretation) · [v1.1.0 Release](https://github.com/huofengdingsong50/iching-interpretation/releases/tag/v1.1.0) · [作品详情页](https://huofengdingsong50.github.io/iching-interpretation/index.html)
 
 ### 2. 《滴天髓补充》（扩充研习版）
 
 理论阐发、经典命例与六维审盘图谱。从阴阳干支、月令、调候、格局、岁运与典籍命例入手，整理六维联立审盘法。理论十卷之后附月令、运柱和日时三部研习图谱，916 张干支关系表格在 EPUB 中全部自适应重排。
 
-- **在线阅读**：[网页原版阅读与全书搜索](https://kuyakimtrading-a11y.github.io/ditiansui-supplement/read.html)
-- **电子书下载**：[下载 PDF 定稿（534 页）](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases/download/v1.1.0/ditiansui-supplement.pdf) · [下载 EPUB 重排版](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases/download/v1.1.0/ditiansui-supplement.epub)
-- **项目主页**：[GitHub 仓库](https://github.com/kuyakimtrading-a11y/ditiansui-supplement) · [v1.1.0 Release](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases/tag/v1.1.0) · [作品详情页](https://kuyakimtrading-a11y.github.io/ditiansui-supplement/index.html)
+- **在线阅读**：[网页原版阅读与全书搜索](https://huofengdingsong50.github.io/ditiansui-supplement/read.html)
+- **电子书下载**：[下载 PDF 定稿（534 页）](https://github.com/huofengdingsong50/ditiansui-supplement/releases/download/v1.1.0/ditiansui-supplement.pdf) · [下载 EPUB 重排版](https://github.com/huofengdingsong50/ditiansui-supplement/releases/download/v1.1.0/ditiansui-supplement.epub)
+- **项目主页**：[GitHub 仓库](https://github.com/huofengdingsong50/ditiansui-supplement) · [v1.1.0 Release](https://github.com/huofengdingsong50/ditiansui-supplement/releases/tag/v1.1.0) · [作品详情页](https://huofengdingsong50.github.io/ditiansui-supplement/index.html)
 
 ## 赞赏作者（自愿）
 
@@ -60,4 +60,4 @@
 
 ## 反馈与讨论
 
-勘误请在对应作品仓库提交 [Issues](https://github.com/kuyakimtrading-a11y/iching-interpretation/issues/new/choose)，读法和学术讨论可在对应仓库的 Discussions 交流。后续作品与修订将通过 [GitHub 主页](https://github.com/kuyakimtrading-a11y) 和 [官方阅读站](https://kuyakimtrading-a11y.github.io/) 同步发布。
+勘误请在对应作品仓库提交 [Issues](https://github.com/huofengdingsong50/iching-interpretation/issues/new/choose)，读法和学术讨论可在对应仓库的 Discussions 交流。后续作品与修订将通过 [GitHub 主页](https://github.com/huofengdingsong50) 和 [官方阅读站](https://huofengdingsong50.github.io/) 同步发布。
