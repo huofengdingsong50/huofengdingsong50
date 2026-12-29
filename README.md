@@ -1,6 +1,6 @@
 # 阿松
 
-**易学 · 子平命理 · 实用心理学与跨学科思想研习** · [官方阅读站](https://huofengdingsong50.github.io/)
+**易学 · 子平命理 · 实用心理学 · 人生哲学与跨学科思想研习** · [官方阅读站](https://huofengdingsong50.github.io/)
 
 > **补古人之未言，校旧书之未明，立新时代之子平正法。**
 >
@@ -18,7 +18,7 @@
 >
 > —— 阿松
 
-这里汇集阿松关于《周易》经传、传统子平命理、实用心理学与跨学科思想的原创著作。**三部作品均提供完整免费的在线阅读、PDF 定稿与 EPUB 电子书下载，无需登录，自愿赞赏。**
+这里汇集阿松（本名曹雪松）关于《周易》经传、传统子平命理、实用心理学、人生哲学与跨学科思想的原创著作。**四部作品均提供完整免费的在线阅读、PDF 定稿与 EPUB 电子书下载，无需登录，自愿赞赏。**
 
 ## 著作与免费下载
 
@@ -46,9 +46,17 @@
 - **电子书下载**：[下载 PDF 定稿（19 页）](https://huofengdingsong50.github.io/practical-psychology-200/practical-psychology-200.pdf) · [下载 EPUB 重排版](https://github.com/huofengdingsong50/practical-psychology-200/releases/download/v1.0.0/practical-psychology-200.epub)
 - **项目主页**：[GitHub 仓库](https://github.com/huofengdingsong50/practical-psychology-200) · [v1.0.0 Release](https://github.com/huofengdingsong50/practical-psychology-200/releases/tag/v1.0.0) · [作品详情页](https://huofengdingsong50.github.io/practical-psychology-200/)
 
+### 4. 人生建议指南
+
+曹雪松 著（笔名阿松）。面向普通人的生活哲学：1000 条人生哲思、1000 条生活行动建议、50 篇原创短故事与 12 章写给年轻人的未来发展指南（全书 826 页、正文约 31.5 万字）。从尊严、善良与选择出发，谈怎样理解别人、保护自己、经营日常，以及在不知道未来答案时怎样继续行动。
+
+- **在线阅读**：[全文在线阅读与检索（四编目录、关键词实时搜索、编号直达）](https://huofengdingsong50.github.io/life-advice-guide/read.html)
+- **电子书下载**：[下载 PDF 定稿（826 页）](https://github.com/huofengdingsong50/life-advice-guide/releases/download/v1.0.0/life-advice-guide.pdf) · [下载 EPUB 重排版](https://github.com/huofengdingsong50/life-advice-guide/releases/download/v1.0.0/life-advice-guide.epub)
+- **项目主页**：[GitHub 仓库](https://github.com/huofengdingsong50/life-advice-guide) · [v1.0.0 Release](https://github.com/huofengdingsong50/life-advice-guide/releases/tag/v1.0.0) · [作品详情页](https://huofengdingsong50.github.io/life-advice-guide/)
+
 ## 赞赏作者（自愿）
 
-三部作品的在线阅读、PDF 定稿与 EPUB 电子书始终完整免费开放，不设任何阅读或下载门槛。若这些校读与整理对你的研习有所助益，欢迎通过下方任一方式自愿赞赏作者阿松，支持后续的考校、修订与新作写作。
+四部作品的在线阅读、PDF 定稿与 EPUB 电子书始终完整免费开放，不设任何阅读或下载门槛。若这些校读与整理对你的研习有所助益，欢迎通过下方任一方式自愿赞赏作者阿松，支持后续的考校、修订与新作写作。
 
 <table>
   <tr>
@@ -74,4 +82,4 @@
 
 ## 反馈与讨论
 
-勘误请在对应作品仓库提交 Issues（[《易》](https://github.com/huofengdingsong50/iching-interpretation/issues)、[《滴天髓补充》](https://github.com/huofengdingsong50/ditiansui-supplement/issues)、[《实用心理学实战全书》](https://github.com/huofengdingsong50/practical-psychology-200/issues)），读法和学术讨论可在对应仓库的 Discussions 交流。后续作品与修订将通过 [GitHub 主页](https://github.com/huofengdingsong50) 和 [官方阅读站](https://huofengdingsong50.github.io/) 同步发布。
+勘误请在对应作品仓库提交 Issues（[《易》](https://github.com/huofengdingsong50/iching-interpretation/issues)、[《滴天髓补充》](https://github.com/huofengdingsong50/ditiansui-supplement/issues)、[《实用心理学实战全书》](https://github.com/huofengdingsong50/practical-psychology-200/issues)、[《人生建议指南》](https://github.com/huofengdingsong50/life-advice-guide/issues)），读法和学术讨论可在对应仓库的 Discussions 交流。后续作品与修订将通过 [GitHub 主页](https://github.com/huofengdingsong50) 和 [官方阅读站](https://huofengdingsong50.github.io/) 同步发布。
